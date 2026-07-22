@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phishing Detection Using Natural Language Processing</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#F3F4F6;
+            color:#1F2937;
+            line-height:1.7;
+        }
+
+        header{
+            background:#1E3A8A;
+            color:white;
+            padding:60px 20px;
+            text-align:center;
+        }
+
+        header h1{
+            font-size:42px;
+            margin-bottom:15px;
+        }
+
+        header p{
+            font-size:20px;
+            max-width:900px;
+            margin:auto;
+        }
+
+        .container{
+            width:90%;
+            max-width:1200px;
+            margin:40px auto;
+        }
+
+        section{
+            background:white;
+            padding:30px;
+            margin-bottom:25px;
+            border-radius:10px;
+            box-shadow:0 3px 8px rgba(0,0,0,.08);
+        }
+
+        h2{
+            color:#1E3A8A;
+            margin-bottom:20px;
+        }
+
+        ul{
+            margin-left:25px;
+        }
+
+        li{
+            margin-bottom:8px;
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            margin-top:20px;
+        }
+
+        table th,
+        table td{
+            border:1px solid #ddd;
+            padding:12px;
+            text-align:left;
+        }
+
+        table th{
+            background:#1E3A8A;
+            color:white;
+        }
+
+        footer{
+            background:#1F2937;
+            color:white;
+            text-align:center;
+            padding:25px;
+            margin-top:40px;
+        }
+
+        .feature-grid{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+            gap:20px;
+        }
+
+        .card{
+            background:#F9FAFB;
+            padding:20px;
+            border-radius:8px;
+            border-left:5px solid #2563EB;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🛡️ Phishing Detection Using Natural Language Processing</h1>
+
+<p>
+
+An intelligent phishing detection system that applies Natural Language
+Processing (NLP) and a fine-tuned DistilBERT transformer model to identify
+phishing emails, messages, and malicious URLs through an interactive web application.
+
+</p>
+
+</header>
+
+<div class="container">
+
+<section>
+
+<h2>Project Overview</h2>
+
+<p>
+
+This project investigates the application of Natural Language Processing (NLP)
+and transformer-based language models to improve phishing detection within a
+cybersecurity context. Traditional rule-based approaches often struggle to detect
+new and evolving phishing attacks. The developed system analyses emails,
+messages, and URLs to distinguish phishing attempts from legitimate
+communications using a fine-tuned DistilBERT model integrated into a
+Streamlit-based web application.
+
+</p>
+
+</section>
+
+<section>
+
+<h2>Key Features</h2>
+
+<div class="feature-grid">
+
+<div class="card">
+
+<h3>🛡️ Manual Prediction</h3>
+
+<p>
+
+Analyse suspicious emails, messages, or URLs and receive phishing predictions,
+confidence scores, phishing risk levels, probability scores, and explanatory feedback.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>📄 TXT File Analysis</h3>
+
+<p>
+
+Upload plain text files and automatically analyse multiple messages through
+batch phishing detection.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>📊 CSV Batch Analysis</h3>
+
+<p>
+
+Analyse datasets stored in CSV format, generate phishing predictions,
+and download the processed results.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>📈 User Dashboard</h3>
+
+<p>
+
+Review previous predictions, confidence statistics,
+prediction history, and download personal prediction logs.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>🛠 Administrator Dashboard</h3>
+
+<p>
+
+Monitor system activity, review user statistics,
+visualise phishing trends, analyse prediction distributions,
+and export system logs.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>📉 Model Evaluation</h3>
+
+<p>
+
+Review model evaluation metrics including Accuracy,
+Precision, Recall, F1-score, Confusion Matrix,
+ROC Curve, and Precision–Recall Curve.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Phishing Detection Model</h2>
+
+<table>
+
+<tr>
+<th>Model</th>
+<td>DistilBERT (distilbert-base-uncased)</td>
+</tr>
+
+<tr>
+<th>Framework</th>
+<td>Hugging Face Transformers</td>
+</tr>
+
+<tr>
+<th>Deep Learning Library</th>
+<td>PyTorch</td>
+</tr>
+
+<tr>
+<th>Classification Task</th>
+<td>Binary Text Classification</td>
+</tr>
+
+<tr>
+<th>Classes</th>
+<td>Legitimate / Phishing</td>
+</tr>
+
+<tr>
+<th>Training Environment</th>
+<td>Google Colab</td>
+</tr>
+
+</table>
+
+</section>
+
+<section>
+
+<h2>Technology Stack</h2>
+
+<ul>
+
+<li>Python</li>
+<li>Streamlit</li>
+<li>Natural Language Processing (NLP)</li>
+<li>Hugging Face Transformers</li>
+<li>DistilBERT</li>
+<li>PyTorch</li>
+<li>Pandas</li>
+<li>Scikit-learn</li>
+<li>Matplotlib</li>
+<li>Seaborn</li>
+<li>Plotly</li>
+
+</ul>
+
+</section>
+
+<section>
+
+<h2>Application Workflow</h2>
+
+<ol>
+
+<li>User enters an email, message, or URL.</li>
+
+<li>The input is tokenised using the DistilBERT tokenizer.</li>
+
+<li>The fine-tuned DistilBERT model analyses the contextual language.</li>
+
+<li>The application predicts whether the input is Legitimate or Phishing.</li>
+
+<li>The prediction, confidence score, phishing risk level, and explanation are displayed.</li>
+
+<li>The prediction is recorded and visualised within the dashboards.</li>
+
+</ol>
+
+</section>
+
+<section>
+
+<h2>Model Performance</h2>
+
+<table>
+
+<tr>
+
+<th>Metric</th>
+
+<th>Performance</th>
+
+</tr>
+
+<tr>
+
+<td>Accuracy</td>
+
+<td>Refer to Model Evaluation Page</td>
+
+</tr>
+
+<tr>
+
+<td>Precision</td>
+
+<td>High</td>
+
+</tr>
+
+<tr>
+
+<td>Recall</td>
+
+<td>High</td>
+
+</tr>
+
+<tr>
+
+<td>F1-Score</td>
+
+<td>High</td>
+
+</tr>
+
+</table>
+
+<p style="margin-top:20px;">
+
+The application includes a dedicated Model Evaluation page displaying
+the complete classification report, confusion matrix, ROC curve,
+Precision–Recall curve, and evaluation metrics generated during model training.
+
+</p>
+
+</section>
+
+<section>
+
+<h2>Accessibility and Usability</h2>
+
+<ul>
+
+<li>Responsive interface for different screen sizes.</li>
+
+<li>Accessible colour palette with improved contrast.</li>
+
+<li>Consistent navigation throughout the application.</li>
+
+<li>Clear labels, validation messages, and prediction feedback.</li>
+
+<li>User-friendly dashboards and visual analytics.</li>
+
+<li>Downloadable prediction history and system logs.</li>
+
+</ul>
+
+</section>
+
+<section>
+
+<h2>Cybersecurity Contribution</h2>
+
+<p>
+
+The project demonstrates how Natural Language Processing can be applied
+to strengthen phishing detection within a cybersecurity context.
+By combining transformer-based language models with an interactive
+web application, the system provides an intelligent and practical
+approach for analysing phishing emails, messages, and URLs while
+supporting both individual users and administrators through visual
+analytics and prediction management.
+
+</p>
+
+</section>
+
+<section>
+
+<h2>Live Demonstration</h2>
+
+<p>
+
+A live deployment of the application has been developed to demonstrate
+the complete phishing detection system.
+
+</p>
+
+<p>
+
+<strong>GitHub Repository:</strong><br>
+https://github.com/tisheoluwa/AI-Phishing-Detector
+
+</p>
+
+<p>
+
+<strong>Live Application:</strong><br>
+https://ai-phishing-detector-bytishe.streamlit.app/
+
+</p>
+
+</section>
+
+<section>
+
+<h2>Author</h2>
+
+<p>
+
+<strong>RO293</strong><br>
+
+MSc Cyber Security<br>
+
+Project Title: <strong>Phishing Detection Using Natural Language Processing</strong>
+
+</p>
+
+</section>
+
+</div>
+
+<footer>
+
+© 2026 Phishing Detection Using Natural Language Processing | MSc Cyber Security Project
+
+</footer>
+
+</body>
+</html>

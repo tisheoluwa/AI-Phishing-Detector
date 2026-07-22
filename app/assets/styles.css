@@ -1,0 +1,620 @@
+/* ==========================================================
+   AI PHISHING DETECTION SYSTEM
+   Accessible Cybersecurity Theme
+   WCAG 2.2 AA Inspired
+==========================================================*/
+
+
+/*==========================================================
+  GLOBAL
+==========================================================*/
+
+html,
+body,
+.stApp{
+    background:#F5F7FA;
+    color:#1F2937;
+    font-family:"Segoe UI",Arial,sans-serif;
+    font-size:16px;
+    line-height:1.6;
+}
+
+
+/*==========================================================
+  HEADINGS
+==========================================================*/
+
+h1{
+    color:#0F172A;
+    font-weight:700;
+    margin-bottom:0.3rem;
+}
+
+h2{
+    color:#1E3A8A;
+    font-weight:600;
+    margin-top:1rem;
+}
+
+h3{
+    color:#1F2937;
+    font-weight:600;
+}
+
+h4,h5,h6{
+    color:#374151;
+}
+
+
+/*==========================================================
+  SIDEBAR
+==========================================================*/
+
+section[data-testid="stSidebar"]{
+    background:#0F172A;
+    border-right:2px solid #1E3A8A;
+}
+
+section[data-testid="stSidebar"] *{
+    color:white;
+}
+
+section[data-testid="stSidebar"] h1,
+section[data-testid="stSidebar"] h2,
+section[data-testid="stSidebar"] h3{
+    color:white;
+}
+
+
+/*==========================================================
+  BUTTONS
+==========================================================*/
+
+/*==========================================================
+  PRIMARY BUTTONS
+==========================================================*/
+
+.stButton > button{
+
+    background:#2563EB !important;
+
+    color:#FFFFFF !important;
+
+    font-weight:700;
+
+    border:none;
+
+    border-radius:10px;
+
+    min-height:48px;
+
+    transition:0.2s;
+}
+
+.stButton > button:hover{
+
+    background:#1D4ED8 !important;
+
+    color:#FFFFFF !important;
+
+    font-weight:700;
+
+    border:none;
+}
+
+.stButton > button:active{
+
+    color:#FFFFFF !important;
+}
+
+.stButton > button:focus{
+
+    color:#FFFFFF !important;
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible{
+
+    outline:3px solid #b0ef93;
+
+    outline-offset:3px;
+
+    box-shadow:0 0 0 4px rgba(245,158,11,.25);
+}
+
+/*==========================================================
+  DOWNLOAD BUTTONS
+==========================================================*/
+
+/*==========================================================
+  DOWNLOAD BUTTON
+==========================================================*/
+
+.stDownloadButton > button{
+
+    background:#15803D !important;
+
+    color:#FFFFFF !important;
+
+    font-weight:700;
+
+    border:none;
+}
+
+.stDownloadButton > button:hover{
+
+    background:#14eb6a !important;
+
+    color:#4311ba !important;
+
+    font-weight:700;
+}
+
+.stDownloadButton > button:active{
+
+    color:#FFFFFF !important;
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible{
+
+    outline:3px solid #171410;
+
+    outline-offset:3px;
+
+    box-shadow:0 0 0 4px rgba(245,158,11,.25);
+}
+
+/*==========================================================
+  INPUTS
+==========================================================*/
+
+/*==========================================================
+  INPUTS
+==========================================================*/
+
+.stTextInput input,
+.stTextArea textarea,
+.stSelectbox select,
+input,
+textarea,
+select {
+
+    background-color: #FFFFFF !important;
+
+    color: #1F2937 !important;
+
+    border: 1px solid #CBD5E1 !important;
+
+    border-radius: 8px !important;
+
+    font-size: 16px !important;
+}
+
+/* Placeholder text */
+
+.stTextInput input::placeholder,
+.stTextArea textarea::placeholder{
+
+    color:#6B7280 !important;
+
+    opacity:1;
+}
+
+/*==========================================================
+  METRIC CARDS
+==========================================================*/
+
+[data-testid="stMetric"]{
+
+    background:white;
+
+    border-radius:12px;
+
+    padding:18px;
+
+    border-left:6px solid #2563EB;
+
+    box-shadow:0 2px 8px rgba(0,0,0,.08);
+
+    margin-bottom:10px;
+}
+
+
+/*==========================================================
+  DATAFRAMES
+==========================================================*/
+
+[data-testid="stDataFrame"]{
+
+    border-radius:12px;
+
+    border:1px solid #E5E7EB;
+}
+
+
+/*==========================================================
+  TABLES
+==========================================================*/
+
+table{
+
+    border-collapse:collapse;
+
+    width:100%;
+}
+
+table th{
+
+    background:#E5E7EB;
+
+    font-weight:600;
+}
+
+
+/*==========================================================
+  PROGRESS BAR
+==========================================================*/
+
+.stProgress>div>div>div{
+
+    background:#2563EB;
+}
+
+
+/*==========================================================
+  ALERTS
+==========================================================*/
+
+.stSuccess{
+
+    border-left:6px solid #15803D;
+
+    border-radius:10px;
+}
+
+.stWarning{
+
+    border-left:6px solid #D97706;
+
+    border-radius:10px;
+}
+
+.stError{
+
+    border-left:6px solid #B91C1C;
+
+    border-radius:10px;
+}
+
+.stInfo{
+
+    border-left:6px solid #2563EB;
+
+    border-radius:10px;
+}
+
+
+/*==========================================================
+  EXPANDERS
+==========================================================*/
+
+.streamlit-expanderHeader{
+
+    font-weight:600;
+}
+
+
+/*==========================================================
+  PREDICTION CARDS
+==========================================================*/
+
+.prediction-card{
+
+    border-radius:14px;
+
+    padding:25px;
+
+    margin-top:20px;
+
+    margin-bottom:20px;
+
+    box-shadow:0 4px 12px rgba(0,0,0,.10);
+}
+
+.prediction-card h2{
+
+    margin-top:0;
+}
+
+.prediction-card h4{
+
+    margin-bottom:0;
+}
+
+
+/*==========================================================
+  LEGITIMATE
+==========================================================*/
+
+.legitimate{
+
+    background:#ECFDF5;
+
+    border-left:8px solid #15803D;
+}
+
+
+/*==========================================================
+  PHISHING
+==========================================================*/
+
+.phishing{
+
+    background:#FEF2F2;
+
+    border-left:8px solid #B91C1C;
+}
+
+
+/*==========================================================
+  DASHBOARD CARDS
+==========================================================*/
+
+.dashboard-card{
+
+    background:white;
+
+    border-radius:12px;
+
+    padding:20px;
+
+    box-shadow:0 2px 8px rgba(0,0,0,.08);
+
+    text-align:center;
+}
+
+
+/*==========================================================
+  SEARCH BOX
+==========================================================*/
+
+input[type="text"]{
+
+    min-height:44px;
+}
+
+
+/*==========================================================
+  DIVIDERS
+==========================================================*/
+
+hr{
+
+    border:none;
+
+    border-top:1px solid #E5E7EB;
+}
+
+
+/*==========================================================
+  LINKS
+==========================================================*/
+
+a{
+
+    color:#1D4ED8;
+
+    text-decoration:none;
+}
+
+a:hover{
+
+    text-decoration:underline;
+}
+
+
+/*==========================================================
+  SCROLLBAR
+==========================================================*/
+
+::-webkit-scrollbar{
+
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+
+    background:#E5E7EB;
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#94A3B8;
+
+    border-radius:8px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#64748B;
+}
+
+
+/*==========================================================
+  FOOTER
+==========================================================*/
+
+footer{
+
+    visibility:hidden;
+}
+
+
+/*==========================================================
+  RESPONSIVE
+==========================================================*/
+
+@media (max-width:768px){
+
+    h1{
+
+        font-size:1.8rem;
+    }
+
+    h2{
+
+        font-size:1.4rem;
+    }
+
+    .prediction-card{
+
+        padding:18px;
+    }
+
+    [data-testid="stMetric"]{
+
+        padding:14px;
+    }
+}
+
+/*==========================================================
+  APPLICATION HEADER
+==========================================================*/
+
+.app-header{
+    background:#FFFFFF;
+    padding:2rem;
+    border-radius:16px;
+    border-left:6px solid #2563EB;
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+    margin-bottom:2rem;
+}
+
+.app-title{
+    font-size:2rem;
+    font-weight:700;
+    color:#0F172A;
+    margin-bottom:0.25rem;
+}
+
+.app-subtitle{
+    font-size:1rem;
+    color:#475569;
+}
+
+
+/*==========================================================
+  KPI CARDS
+==========================================================*/
+
+.kpi-card{
+    background:white;
+    border-radius:14px;
+    padding:1.25rem;
+    box-shadow:0 3px 10px rgba(0,0,0,.08);
+    border-top:5px solid #2563EB;
+    text-align:center;
+    height:100%;
+}
+
+.kpi-label{
+    color:#64748B;
+    font-size:0.95rem;
+}
+
+.kpi-value{
+    font-size:2rem;
+    font-weight:700;
+    color:#0F172A;
+}
+
+
+/*==========================================================
+  PREDICTION RESULT
+==========================================================*/
+
+.result-card{
+    background:white;
+    border-radius:16px;
+    padding:2rem;
+    margin-top:1rem;
+    box-shadow:0 5px 18px rgba(0,0,0,.10);
+}
+
+.result-title{
+    font-size:1.6rem;
+    font-weight:700;
+    margin-bottom:0.5rem;
+}
+
+.result-good{
+    color:#15803D;
+}
+
+.result-bad{
+    color:#B91C1C;
+}
+
+.result-info{
+    margin-top:1rem;
+    line-height:1.8;
+}
+
+
+/*==========================================================
+  BADGES
+==========================================================*/
+
+.badge{
+
+    display:inline-block;
+
+    padding:6px 14px;
+
+    border-radius:999px;
+
+    font-weight:600;
+
+    font-size:.9rem;
+
+    margin-top:8px;
+}
+
+.badge-low{
+
+    background:#DCFCE7;
+
+    color:#166534;
+}
+
+.badge-medium{
+
+    background:#FEF3C7;
+
+    color:#92400E;
+}
+
+.badge-high{
+
+    background:#FEE2E2;
+
+    color:#991B1B;
+}
+
+
+/*==========================================================
+  SECTION TITLES
+==========================================================*/
+
+.section-title{
+    font-size:1.4rem;
+    font-weight:700;
+    color:#0F172A;
+    margin-top:2rem;
+    margin-bottom:1rem;
+}
