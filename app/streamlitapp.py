@@ -419,7 +419,9 @@ elif option == "🛠 Administrator Dashboard":
         "Administrator Password",
         type="password"
     )
-
+# Load credentials from Streamlit Secrets
+ 
+    ADMIN_PASSWORD = st.secrets["ADMIN_PASSWORD"]
     if password == ADMIN_PASSWORD:
         show_admin_dashboard()
     elif password:
